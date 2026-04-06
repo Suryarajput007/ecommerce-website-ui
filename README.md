@@ -1,15 +1,37 @@
-# E-commerce Website UI (Canva)
+# 🌍 Travel Website UI Design
 
-This is a UI/UX design project created using Canva.
+This project is a **Travel Website UI Design** created using Canva as part of my UI/UX Internship at SkillBuild Era.
 
-## 🔗 Live Website
+## 🚀 Live Website
 https://surya-uttaratrips.my.canva.site/
 
-## 📌 Features
-- Intuitive browsing
-- Clean UI design
-- Mobile-friendly layout
-- Streamlined checkout concept
+## 🎯 Project Objective
+To design a visually engaging and user-friendly travel website that allows users to explore different destinations and tour packages easily.
 
-## 🛠️ Tool Used
-- Canva
+## ✨ Features
+- Clean and modern UI design
+- Tour packages with detailed information
+- Attractive destination visuals
+- Easy navigation
+- Service-based website layout
+
+## 🧠 UX Focus
+- Intuitive browsing experience  
+- Clear content hierarchy  
+- Balanced use of visuals and text  
+- User-friendly layout  
+
+## 🛠️ Tools Used
+- Canva (UI Design)
+
+## 📌 Project Type
+Service-Based Website (Travel / Tour Booking UI)
+
+## 📷 Preview
+(Add your website screenshot here)
+
+## 🙋‍♂️ Author
+Surya Rajput  
+
+- LinkedIn: https://www.linkedin.com/in/surya-rajput-84425935a  
+- GitHub: https://github.com/Suryarajput007
